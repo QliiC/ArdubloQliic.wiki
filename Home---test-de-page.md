@@ -1,7 +1,7 @@
 Welcome to the ArdubloQliic wiki!
 index
 - Débutant
-- niveau 2
-- niveau 3 
-- niveau 4 
+- Niveau 2
+- Niveau 3 
+- Niveau 4 
 
